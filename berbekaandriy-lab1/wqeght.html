@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Форми</title>
+</head>
+
+<body>
+
+<h2>Реєстрація</h2>
+
+<form>
+  <!-- Email -->
+  <label for="reg_email">Електронна пошта:</label><br>
+  <input type="email" id="reg_email" name="reg_email" placeholder="you@example.com" required><br><br>
+
+  <!-- Пароль -->
+  <label for="reg_pass">Пароль:</label><br>
+  <input type="password" id="reg_pass" name="reg_pass" placeholder="Мінімум 6 символів" minlength="6" required><br><br>
+
+  <!-- Повторення паролю -->
+  <label for="reg_pass2">Повторіть пароль:</label><br>
+  <input type="password" id="reg_pass2" name="reg_pass2" required><br><br>
+
+  <button type="reset">Очистити</button>
+  <button type="submit">Зареєструватися</button>
+</form>
+
+<hr>
+
+<h2>Опитувальник</h2>
+
+<form>
+  <!-- Логін -->
+  <label for="login">Логін:</label><br>
+  <input type="text" id="login" name="login" placeholder="Ваш логін" required><br><br>
+
+  <!-- Email -->
+  <label for="survey_email">Електронна пошта:</label><br>
+  <input type="email" id="survey_email" name="survey_email" placeholder="you@example.com" required><br><br>
+
+  <!-- Розширене текстове поле -->
+  <label for="message">Ваше повідомлення:</label><br>
+  <textarea id="message" name="message" rows="4" cols="40" placeholder="Напишіть повідомлення..." required></textarea><br><br>
+
+  <!-- Випадний список -->
+  <label for="choice">Ваш вибір:</label><br>
+  <select id="choice" name="choice">
+    <option value="default" selected>Виберіть варіант...</option>
+    <option value="1">Пункт 1</option>
+    <option value="2">Пункт 2</option>
+    <option value="3">Пункт 3</option>
+  </select><br><br>
+
+  <!-- Перемикачі (radio) -->
+  <p>Оберіть стать:</p>
+  <input type="radio" id="male" name="gender" value="male">
+  <label for="male">Чоловіча</label><br>
+
+  <input type="radio" id="female" name="gender" value="female">
+  <label for="female">Жіноча</label><br><br>
+
+  <!-- Прапорці (checkbox) -->
+  <p>Ваші інтереси:</p>
+  <input type="checkbox" id="sports" name="interests" value="sports">
+  <label for="sports">Спорт</label><br>
+
+  <input type="checkbox" id="music" name="interests" value="music">
+  <label for="music">Музика</label><br>
+
+  <input type="checkbox" id="books" name="interests" value="books">
+  <label for="books">Книги</label><br><br>
+
+  <!-- Кнопки -->
+  <button type="reset">Очистити</button>
+  <button type="submit">Відправити</button>
+</form>
+
+</body>
+</html>
